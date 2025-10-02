@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excel Estratégico: Do Zero aos Dashboards Impressionadores</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+        color: white;
+        font-family: "Arial", sans-serif;
+        overflow-x: hidden;
+      }
+
+      .header-bg {
+        background: linear-gradient(90deg, #0d0d0d, #1a1a1a);
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        position: relative;
+      }
+
+      .header-bg h1 {
+        background: linear-gradient(to right, #00cc66, #9933ff, #ff3333);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 2.5rem;
+        font-weight: bold;
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      }
+
+      .modulo-bg {
+        background-color: #1a1a1a;
+        border-left: 5px solid #00cc66;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      .modulo-bg:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      }
+
+      .modulo-vermelho {
+        border-left: 5px solid #ff3333;
+      }
+      .modulo-roxo {
+        border-left: 5px solid #9933ff;
+      }
+      .modulo-azul {
+        border-left: 5px solid #0066ff;
+      }
+
+      .btn-toggle {
+        background: linear-gradient(to right, #333, #222);
+        border: none;
+        color: white;
+        width: 100%;
+        text-align: left;
+        padding: 15px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        transition: all 0.3s ease;
+      }
+
+      .btn-toggle:hover {
+        background: linear-gradient(to right, #444, #333);
+        color: #00cc66;
+      }
+
+      .video-container {
+        position: relative;
+        padding-bottom: 56.25%;
+        height: 0;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        margin: 20px 0;
+      }
+
+      .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .carousel-item img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .titulo-secao {
+        background: linear-gradient(to right, #00cc66, #9933ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      .glow {
+        text-shadow: 0 0 10px rgba(0, 204, 102, 0.7);
+      }
+
+      .btn-custom {
+        background: linear-gradient(45deg, #00cc66, #9933ff);
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-weight: bold;
+        transition: all 0.4s ease;
+        box-shadow: 0 4px 15px rgba(0, 204, 102, 0.3);
+      }
+
+      .btn-custom:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 25px rgba(0, 204, 102, 0.5);
+      }
+
+      .footer {
+        background-color: #0d0d0d;
+        padding: 20px;
+        text-align: center;
+        margin-top: 30px;
+      }
+
+      .comparison-card {
+        background: #1a1a1a;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+        transition: transform 0.3s ease;
+      }
+
+      .comparison-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .vs {
+        font-size: 2rem;
+        color: #ff3333;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      .icon-check {
+        color: #00cc66;
+        font-size: 1.5rem;
+      }
+
+      .icon-x {
+        color: #ff3333;
+        font-size: 1.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 🔹 CABEÇALHO COM LOGO -->
+    <header class="header-bg">
+      <img src="logo.png" alt="Logo do Curso" style="height: 80px" />
+      <h1 class="glow">
+        Excel Estratégico: Do Zero aos Dashboards Impressionadores
+      </h1>
+      <p class="lead mt-2">
+        Aprenda a criar relatórios e dashboards profissionais com Excel
+      </p>
+      <a href="#ementa" class="btn btn-custom mt-3">Ver Ementa Completa</a>
+    </header>
+
+    <!-- 🔹 VÍDEO DE APRESENTAÇÃO -->
+    <!-- 🔹 VÍDEO DE APRESENTAÇÃO -->
+    <!-- 🔹 VÍDEO DE APRESENTAÇÃO -->
+    <section class="p-4">
+      <div class="container">
+        <h2 class="titulo-secao">Assista ao Vídeo de Apresentação</h2>
+        <div class="video-container">
+          <div class="video-wrapper">
+            <video controls>
+              <source src="video.mp4" type="video/mp4" />
+              Seu navegador não suporta o elemento de vídeo.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 CARROSSEL DE IMAGENS -->
+    <section class="p-4">
+      <div class="container">
+        <h2 class="titulo-secao">Veja Alguns Dashboards Criados</h2>
+        <div
+          id="carouselExample"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img1.jpg" alt="Dashboard Financeiro" />
+            </div>
+            <div class="carousel-item">
+              <img src="img2.jpg" alt="Dashboard de Vendas" />
+            </div>
+            <div class="carousel-item">
+              <img src="img3.jpg" alt="Dashboard RH" />
+            </div>
+            <div class="carousel-item">
+              <img src="img4.jpg" alt="Dashboard Marketing" />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 DIFERENCIAIS: CURSOS COMUNS vs NOSSO CURSO -->
+    <section class="p-4">
+      <div class="container">
+        <h2 class="titulo-secao">Por que nosso curso é diferente?</h2>
+        <div class="row">
+          <div class="col-md-5">
+            <div class="comparison-card">
+              <h3 class="text-center text-danger">Cursos Comuns</h3>
+              <ul class="list-unstyled">
+                <li>
+                  <i class="fas fa-times icon-x"></i> Engessado, desatualizado e
+                  sem aplicações reais
+                </li>
+                <li>
+                  <i class="fas fa-times icon-x"></i> Sem didática, linguagem
+                  muito técnica
+                </li>
+                <li>
+                  <i class="fas fa-times icon-x"></i> Sem contato com outras
+                  pessoas
+                </li>
+                <li>
+                  <i class="fas fa-times icon-x"></i> Sem suporte a dúvidas
+                </li>
+                <li>
+                  <i class="fas fa-times icon-x"></i> Poucos ou nenhum exercício
+                  prático
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div
+            class="col-md-2 d-flex align-items-center justify-content-center"
+          >
+            <div class="vs">VS</div>
+          </div>
+          <div class="col-md-5">
+            <div class="comparison-card">
+              <h3 class="text-center text-success">Nosso Curso de Excel</h3>
+              <ul class="list-unstyled">
+                <li>
+                  <i class="fas fa-check icon-check"></i> Atualizado, dinâmico e
+                  que te prepara pro mercado
+                </li>
+                <li>
+                  <i class="fas fa-check icon-check"></i> Didática e linguagem
+                  simples, partindo do zero
+                </li>
+                <li>
+                  <i class="fas fa-check icon-check"></i> Troca de conhecimento
+                  e experiência
+                </li>
+                <li>
+                  <i class="fas fa-check icon-check"></i> Acompanhamento
+                  completo com especialistas
+                </li>
+                <li>
+                  <i class="fas fa-check icon-check"></i> Desafios e projetos
+                  reais ao longo do curso
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 EMENTA COMPLETA -->
+    <section id="ementa" class="p-4">
+      <div class="container">
+        <h2 class="titulo-secao">EMENTA COMPLETA DO CURSO</h2>
+
+        <div class="accordion" id="moduloAccordion">
+          <!-- PARTE 1 -->
+          <div class="modulo-bg p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#modulo1"
+            >
+              <i class="fas fa-book me-2"></i>Módulo 1 – Primeiros Passos no
+              Excel
+            </button>
+            <div
+              id="modulo1"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Nomenclaturas</li>
+                <li>Guias e Abas</li>
+                <li>Exibição da Planilha</li>
+                <li>Alterando Idioma</li>
+                <li>Estrutura de uma planilha profissional</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-vermelho p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#modulo2"
+            >
+              <i class="fas fa-keyboard me-2"></i>Módulo 2 – Atalhos Essenciais
+            </button>
+            <div
+              id="modulo2"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Navegação rápida (CTRL + SETAS...)</li>
+                <li>Seleção e edição inteligente</li>
+                <li>Filtros e tabelas</li>
+                <li>Formatação rápida</li>
+                <li>Boas práticas: como aprender e dominar novos atalhos</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-roxo p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#modulo3"
+            >
+              <i class="fas fa-paint-brush me-2"></i>Módulo 3 – Formatação e
+              Estruturação
+            </button>
+            <div
+              id="modulo3"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Ajustar, ocultar e agrupar linhas/colunas</li>
+                <li>Fonte, preenchimento, alinhamento e bordas</li>
+                <li>Formatação condicional</li>
+                <li>Tabelas: design, segmentação, uso em fórmulas</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-azul p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#modulo4"
+            >
+              <i class="fas fa-calculator me-2"></i>Módulo 4 – Funções Básicas
+            </button>
+            <div
+              id="modulo4"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Operadores matemáticos</li>
+                <li>Funções SOMA, MÉDIA, ARRED, CONT...</li>
+                <li>Auditoria de fórmulas</li>
+                <li>Exercícios de fixação (parte 1 a 5)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-vermelho p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#modulo5"
+            >
+              <i class="fas fa-table me-2"></i>Módulo 5 – Tabelas Dinâmicas
+            </button>
+            <div
+              id="modulo5"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Introdução e montagem</li>
+                <li>Trabalhando com datas e agrupamentos</li>
+                <li>Campos calculados e gráficos dinâmicos</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-roxo p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#modulo6"
+            >
+              <i class="fas fa-chart-bar me-2"></i>Módulo 6 – Gráficos
+              Profissionais
+            </button>
+            <div
+              id="modulo6"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Gráficos combinados, especiais (Gantt, Pareto, etc.)</li>
+                <li>Formatação condicional aplicada a gráficos</li>
+                <li>Linhas de tendência e previsão</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- PARTE 2 - AVANÇADOS -->
+          <div class="modulo-bg modulo-azul p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#moduloA1"
+            >
+              <i class="fas fa-cogs me-2"></i>Módulo A1 – Funções do Mercado de
+              Trabalho
+            </button>
+            <div
+              id="moduloA1"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>SE, E, OU, PROCV, PROCH, PROCX</li>
+                <li>CORRESP, ÍNDICE, DESLOC, INDIRETO</li>
+                <li>Exercícios integrando várias funções</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-vermelho p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#moduloA2"
+            >
+              <i class="fas fa-calendar-alt me-2"></i>Módulo A2 – Funções de
+              Data
+            </button>
+            <div
+              id="moduloA2"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Diferença entre datas (DATADIF)</li>
+                <li>Dias úteis e cálculos com horas</li>
+                <li>Análises de crescimento (YoY, MoM)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modulo-bg modulo-roxo p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#moduloA3"
+            >
+              <i class="fas fa-dollar-sign me-2"></i>Módulo A3 – Funções
+              Financeiras
+            </button>
+            <div
+              id="moduloA3"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>Juros simples e compostos</li>
+                <li>VF, VP, NPER, TAXA, PGTO</li>
+                <li>VPL, TIR e Payback</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- PARTE 3 - DASHBOARDS -->
+          <div class="modulo-bg modulo-azul p-3 mb-3 rounded">
+            <button
+              class="btn btn-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#moduloFinal"
+            >
+              <i class="fas fa-chart-pie me-2"></i>Módulo Final – Criação de
+              Dashboards Profissionais
+            </button>
+            <div
+              id="moduloFinal"
+              class="collapse"
+              data-bs-parent="#moduloAccordion"
+            >
+              <ul>
+                <li>O que é um Dashboard e boas práticas de design</li>
+                <li>Criação de controles interativos</li>
+                <li>4 Dashboards prontos: Financeiro, Vendas, RH, Marketing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 BOTÃO FINAL -->
+    <div class="text-center p-4">
+      <a href="#" class="btn btn-custom btn-lg">Garanta sua Vaga Agora!</a>
+    </div>
+
+    <!-- 🔹 RODAPÉ -->
+    <footer class="footer">
+      <p>&copy; 2025 - Excel Estratégico - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
